@@ -19,4 +19,4 @@ Mint announcements on websites and social posts often lie: a site can say "mint 
 Every claim the agent makes is a checkable statement about on-chain data. The next step is attaching a zero-knowledge proof to each verdict, so "this mint is safe to sign" becomes a claim anyone can verify without trusting the agent.
 
 ## Status
-Running daily for my own wallets. Built and operated by a solo user in Indonesia — submitted to the zkVerify Agent Games, Wildcard track.
+Running daily for my own wallets. Built and operated by a solo user in Indonesia. The zkVerify Agent Games entry (Wildcard track) has closed for submissions; results are pending while the agent keeps screening mints and claims in daily use.
